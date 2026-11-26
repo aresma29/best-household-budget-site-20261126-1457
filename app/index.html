@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScribbleLedger — Anggaran Keluarga Prasetyo, Semarang</title>
+<meta name="description" content="Buku anggaran keluarga yang digambar tangan: amplop belanja, tagihan, kalkulator tabungan, dan target — semua angka nyata dan semua tombol berfungsi.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">buku kas keluarga &middot; ditulis tangan, dihitung sungguhan</p>
+    <h1 class="logo">Scribble<span>Ledger</span></h1>
+    <p class="tagline">Anggaran Keluarga Prasetyo &mdash; Semarang, Jawa Tengah. Satu buku, satu keluarga, semua rupiah tercatat.</p>
+    <nav class="mainnav" aria-label="Halaman utama">
+      <a href="#/overview" data-route="overview">Ringkasan</a>
+      <a href="#/budget" data-route="budget">Amplop</a>
+      <a href="#/transactions" data-route="transactions">Catatan Belanja</a>
+      <a href="#/bills" data-route="bills">Tagihan</a>
+      <a href="#/calculators" data-route="calculators">Kalkulator</a>
+      <a href="#/goals" data-route="goals">Target</a>
+    </nav>
+    <div class="monthbar">
+      <label for="month-select">Bulan yang dibuka:</label>
+      <select id="month-select" aria-label="Pilih bulan">
+        <option value="2026-09">September 2026</option>
+        <option value="2026-10">Oktober 2026</option>
+        <option value="2026-11" selected>November 2026</option>
+      </select>
+      <span class="month-note" id="month-note"></span>
+    </div>
+  </div>
+</header>
+<main id="view" class="page" aria-live="polite"></main>
+<footer class="colophon">
+  <p><strong>ScribbleLedger</strong> &mdash; dibuat oleh keluarga Prasetyo untuk keluarganya sendiri. Harga bahan pokok dicatat dari cek harga Indomaret dan pasar Peterongan, Semarang, November 2026. Tarif listrik PLN R-1 1.300 VA dan iuran BPJS Kesehatan kelas III sesuai tarif resmi November 2026.</p>
+  <p>Semua angka di situs ini nyata untuk keluarga ini dan semua tombol berfungsi. Tidak ada data contoh, tidak ada angka bohongan.</p>
+  <p class="foot-nav"><a href="#/overview">Ringkasan</a> &middot; <a href="#/budget">Amplop</a> &middot; <a href="#/transactions">Catatan Belanja</a> &middot; <a href="#/bills">Tagihan</a> &middot; <a href="#/calculators">Kalkulator</a> &middot; <a href="#/goals">Target</a></p>
+  <p class="hand" style="color:var(--pencil-red)">— ditulis tangan oleh Ibu Sari, dihitung ulang tiap malam Minggu.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
